@@ -1,0 +1,40 @@
+# --- Python ---
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# --- Virtual environments ---
+.env
+*.env
+
+# --- Build files ---
+build/
+dist/
+*.egg-info/
+
+# --- Logs ---
+*.log
+
+# --- VS Code ---
+.vscode/
+
+# --- System files ---
+Thumbs.db
+.DS_Store
+
+# --- SQLite database files ---
+*.db    
+*.sqlite3
+*.sqlite
+*.db-journal
+*.sqlite-wal
+*.sqlite-shm
+
+# Database files
+data/*.db
+data/*.bak*
+data/*.sqlite3
+data/*.sqlite   
